@@ -5,4 +5,7 @@ target/
 *.iml
 *.log
 cloudflared.exe
-
+.vercel
+.netlify/
+dist/
+build_dist.js
