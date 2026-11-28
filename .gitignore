@@ -4,4 +4,5 @@ target/
 .vscode/
 *.iml
 *.log
+cloudflared.exe
 
